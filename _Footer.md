@@ -4,9 +4,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME/ai-website-assistant">📦 Repository</a> • 
-  <a href="https://github.com/YOUR_USERNAME/ai-website-assistant/issues">🪲 Report Bug</a> • 
-  <a href="https://github.com/YOUR_USERNAME/ai-website-assistant/blob/main/LICENSE">⚖️ License</a> • 
+  <a href="https://github.com/gayananoj-dot/ai-website-assistant">📦 Repository</a> • 
+  <a href="https://github.com/gayananoj-dot/ai-website-assistant/issues">🪲 Report Bug</a> • 
+  <a href="https://github.com/gayananoj-dot/ai-website-assistant/blob/main/LICENSE">⚖️ License</a> • 
   <a href="#">🔝 Back to Top</a>
 </p>
 
