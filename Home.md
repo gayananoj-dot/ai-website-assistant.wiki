@@ -6,9 +6,9 @@ The ai-website-assistant project is currently in an active phase of development 
 **What’s Happening Right Now?**
 We are currently juggling two main priorities:
 
-Feature Build-out: Finalizing the logic for AI-driven interactions and integrating them seamlessly with the website frontend.
+**Feature Build-out: **Finalizing the logic for AI-driven interactions and integrating them seamlessly with the website frontend.
 
-Rigorous Testing: We are running unit and integration tests to catch bugs early. This includes:
+**Rigorous Testing:** We are running unit and integration tests to catch bugs early. This includes:
 
 Testing API response times.
 
